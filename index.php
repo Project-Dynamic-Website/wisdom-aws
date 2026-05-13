@@ -17,7 +17,7 @@
 </head>
 <body>
 <header>
-<img id="bbc-logo" src="https://www.bbc.co.uk/staticassets/purple-1.0.0-64d1a0b15ac7a3e63b1a.svg" alt="BBC Logo">
+<img id="bbc-logo" src="https://cdn.prod.website-files.com/689df7588071e875bdf7d920/689e0a1aac2b43046a6232c8_Bbc-Logo-Schwarz-p-500.png">
 <h1>Weisheit des Tages</h1>
 </header>
  
